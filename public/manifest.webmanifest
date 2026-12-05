@@ -1,0 +1,16 @@
+{
+  "name": "Don't Get Ghosted — Midnight in Paris",
+  "short_name": "Don't Get Ghosted",
+  "description": "Survive 5 turns with a Parisian date without sounding like a textbook.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09080d",
+  "theme_color": "#09080d",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
